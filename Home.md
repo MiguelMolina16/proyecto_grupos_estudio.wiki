@@ -1,6 +1,4 @@
-# Home
-
-## Proyecto de referencia: Sistema de asistencia a grupos de estudio
+# Proyecto de referencia: Sistema de asistencia a grupos de estudio
 
 | Integrantes | Correo | Rol |
 |---|---|---|
