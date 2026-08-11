@@ -1,4 +1,10 @@
-# Proyecto de referencia: Sistema de asistencia a grupos de estudio
+## Proyecto de referencia: Sistema de asistencia a grupos de estudio
+
+## Descripción del producto
+
+Una aplicación móvil orientada a
+
+
 
 | Integrantes | Correo | Rol |
 |---|---|---|
