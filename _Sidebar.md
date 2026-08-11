@@ -1,4 +1,8 @@
-Enunciado del proyecto
+## Documentación
+
+- [Enunciado del proyecto](Enunciado-del-proyecto)
+
+
 Horacio es un estudiante universitario que acostumbra reunirse con sus compañeros para estudiar, preparar exámenes y realizar trabajos en grupo. Con el paso del tiempo, ha participado en diferentes grupos de estudio y en muchas reuniones, por lo que cada vez le resulta más difícil recordar quiénes pertenecen a cada grupo, cuándo se han reunido y quiénes han asistido a las diferentes sesiones.
 
 Para solucionar este problema, Horacio quiere contar con un sistema que le permita organizar sus grupos de estudio y llevar un registro de las reuniones y de la asistencia de sus integrantes. La idea es que el sistema pueda ser utilizado principalmente por los estudiantes que participan en los grupos y que también pueda ser consultado por un docente que acompañe o supervise las actividades realizadas.
