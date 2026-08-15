@@ -8,3 +8,11 @@
 | RQ4 | El sistema deberá permitir al estudiante modificar el nombre y la descripción de un grupo de estudio existente. Al seleccionar un grupo para editar, deberá mostrar los valores actualmente registrados y permitir modificarlos. Antes de guardar los cambios deberá verificar que el nombre y la descripción contengan información. Si los datos son válidos, deberá actualizar el grupo y mostrar la información modificada; si algún dato obligatorio está vacío, deberá rechazar la modificación e indicar el campo que debe completarse. | @Vinni | |
 | RQ5 | El sistema deberá permitir al estudiante eliminar un grupo de estudio existente. Para eliminarlo, deberá seleccionar el grupo y confirmar explícitamente la operación. Si cancela la confirmación, el grupo deberá permanecer sin modificaciones. Si confirma, el sistema deberá eliminar el grupo y las relaciones y registros que dependan exclusivamente de él, incluyendo sus integrantes, reuniones y asistencias, sin dejar referencias a un grupo inexistente. Una vez finalizada la operación, el grupo eliminado no deberá aparecer en el listado de grupos. | @Vinni | hora | 
 | RQ6 | El sistema deberá permitir al estudiante crear una reunión asociada a un grupo de estudio existente. Para crearla, deberá permitir seleccionar el grupo y registrar la fecha, hora, lugar o modalidad y descripción de las actividades realizadas. Antes de guardar la reunión deberá verificar que exista un grupo seleccionado y que la fecha haya sido diligenciada. Si los datos son válidos, deberá registrar la reunión asociándola al grupo seleccionado; si falta alguno de los datos obligatorios, no deberá crearla y deberá informar al estudiante qué dato debe completar. | @Vinni | hora |
+| RQ7 |  | @Vinni | hora |
+| RQ7 |  | @Vinni | hora |
+| RQ7 |  | @Vinni | hora |
+| RQ7 |  | @Vinni | hora |
+| RQ7 |  | @Vinni | hora |
+| RQ7 |  | @Vinni | hora |
+| RQ7 |  | @Vinni | hora |
+| RQ7 |  | @Vinni | hora |
