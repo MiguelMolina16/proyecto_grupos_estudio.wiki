@@ -1,6 +1,6 @@
 # Requerimientos
 
-| Código | Descripción | Rol |
+| Código | Descripción | Rol | hora |
 |---|---|---|---|
 | RQ1 | El sistema deberá permitir al estudiante crear un grupo de estudio ingresando obligatoriamente el nombre y la descripción del grupo. Antes de guardar la información, el sistema deberá verificar que ambos campos contengan datos. Si los dos campos son válidos, deberá registrar el grupo y mostrarlo en el listado de grupos disponibles. Si alguno de los campos está vacío, el sistema no deberá registrar el grupo y deberá indicar al estudiante cuál información debe completar. | @Vinni | hora | 
 | RQ2 | El sistema deberá permitir al estudiante consultar la información de un grupo de estudio existente. Al seleccionar un grupo, deberá mostrar su nombre, descripción, integrantes y reuniones asociadas. Los integrantes y reuniones mostrados deberán corresponder exclusivamente al grupo seleccionado. Si el grupo no existe o no tiene información asociada, el sistema deberá mostrar un mensaje indicando la situación correspondiente. | @Vinni |  | 
