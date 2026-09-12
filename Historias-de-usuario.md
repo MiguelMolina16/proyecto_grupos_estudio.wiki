@@ -29,3 +29,16 @@
 | [HU038](HU038) | Aplicación Flutter | Alta | @bgarcias1|
 | [HU039](HU039) | Eventos de asistencia | Media | @bgarcias1|
 | [HU040](HU040) | Repositorio GitHub | Media | @bgarcias1|
+| [HU041](HU041) | Registro de usuarios | Alta | @cvalenciac |
+| [HU042](HU042) | Recuperar contraseña | Alta | @cvalenciac |
+| [HU043](HU043) | Cambiar contraseña | Alta | @cvalenciac |
+| [HU044](HU044) | Cerrar sesión | Alta | @cvalenciac |
+| [HU045](HU045) | Notificación de reuniones | Alta | @cvalenciac |
+| [HU046](HU046) | Confirmar asistencia previa | Media | @cvalenciac |
+| [HU047](HU047) | Compartir material de estudio | Media | @cvalenciac |
+| [HU048](HU048) | Exportar estadísticas | Media | @cvalenciac |
+| [HU049](HU049) | Panel consolidado docente| Alta | @cvalenciac |
+| [HU050](HU050) | Solicitud para unirse a grupo | Alta | @cvalenciac |
+| [HU051](HU051) | Límite de integrantes | Media | @cvalenciac |
+| [HU052](HU052) | Editar perfil de usuario | Media | @cvalenciac |
+
