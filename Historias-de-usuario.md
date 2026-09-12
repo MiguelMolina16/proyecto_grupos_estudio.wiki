@@ -1,7 +1,7 @@
 # Historias de Usuario
 
 | Código | Nombre | Prioridad | Responsable |
-|---|---|---|---|---|
+|---|---|---|---|
 | [HU001](HU001) | Consultar estadísticas de participación | Alta | @cvalenciac|
 | [HU002](HU002) | Ver lista de grupos e integrantes|  Alta | @cvalenciac |
 | [HU003](HU003) | Crear grupo de estudio | Alta | @mmolinae |
