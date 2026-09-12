@@ -32,13 +32,13 @@
 | [HU028](HU028) | Registro de usuarios | Alta | @cvalenciac |
 | [HU029](HU029) | Recuperar contraseña | Alta | @cvalenciac |
 | [HU030](HU030) | Cambiar contraseña | Alta | @cvalenciac |
-| [HU031](HU044) | Cerrar sesión | Alta | @cvalenciac |
-| [HU032](HU045) | Notificación de reuniones | Alta | @cvalenciac |
-| [HU033](HU046) | Confirmar asistencia previa | Media | @cvalenciac |
-| [HU034](HU047) | Compartir material de estudio | Media | @cvalenciac |
-| [HU035](HU048) | Exportar estadísticas | Media | @cvalenciac |
-| [HU036](HU049) | Panel consolidado docente| Alta | @cvalenciac |
-| [HU037](HU050) | Solicitud para unirse a grupo | Alta | @cvalenciac |
-| [HU038](HU051) | Límite de integrantes | Media | @cvalenciac |
-| [HU039](HU052) | Editar perfil de usuario | Media | @cvalenciac |
+| [HU031](HU031) | Cerrar sesión | Alta | @cvalenciac |
+| [HU032](HU032) | Notificación de reuniones | Alta | @cvalenciac |
+| [HU033](HU033) | Confirmar asistencia previa | Media | @cvalenciac |
+| [HU034](HU034) | Compartir material de estudio | Media | @cvalenciac |
+| [HU035](HU035) | Exportar estadísticas | Media | @cvalenciac |
+| [HU036](HU036) | Panel consolidado docente| Alta | @cvalenciac |
+| [HU037](HU037) | Solicitud para unirse a grupo | Alta | @cvalenciac |
+| [HU038](HU038) | Límite de integrantes | Media | @cvalenciac |
+| [HU039](HU039) | Editar perfil de usuario | Media | @cvalenciac |
 
