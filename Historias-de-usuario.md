@@ -22,16 +22,16 @@
 | [HU018](HU018) | Consultar estadísticas de grupo  | Media | @bgarcias1|
 | [HU019](HU019) | Buscar grupos o estudiantes | Alta | @bgarcias1|
 | [HU020](HU020) | Consultar reuniones por fecha | Alta | @bgarcias1|
-| [HU021](HU032) | Consultar reuniones asistidas por estudiante | Alta | @bgarcias1|
-| [HU022](HU033) | Consultar historial de asistencia | Media | @bgarcias1|
-| [HU023](HU034) | Consulta docente | Alta | @bgarcias1|
-| [HU024](HU035) | Inicio de sesión | Alta | @bgarcias1|
-| [HU025](HU038) | Aplicación Flutter | Alta | @bgarcias1|
-| [HU026](HU039) | Eventos de asistencia | Media | @bgarcias1|
-| [HU027](HU040) | Repositorio GitHub | Media | @bgarcias1|
-| [HU028](HU041) | Registro de usuarios | Alta | @cvalenciac |
-| [HU029](HU042) | Recuperar contraseña | Alta | @cvalenciac |
-| [HU030](HU043) | Cambiar contraseña | Alta | @cvalenciac |
+| [HU021](HU021) | Consultar reuniones asistidas por estudiante | Alta | @bgarcias1|
+| [HU022](HU022) | Consultar historial de asistencia | Media | @bgarcias1|
+| [HU023](HU023) | Consulta docente | Alta | @bgarcias1|
+| [HU024](HU024) | Inicio de sesión | Alta | @bgarcias1|
+| [HU025](HU025) | Aplicación Flutter | Alta | @bgarcias1|
+| [HU026](HU026) | Eventos de asistencia | Media | @bgarcias1|
+| [HU027](HU027) | Repositorio GitHub | Media | @bgarcias1|
+| [HU028](HU028) | Registro de usuarios | Alta | @cvalenciac |
+| [HU029](HU029) | Recuperar contraseña | Alta | @cvalenciac |
+| [HU030](HU030) | Cambiar contraseña | Alta | @cvalenciac |
 | [HU031](HU044) | Cerrar sesión | Alta | @cvalenciac |
 | [HU032](HU045) | Notificación de reuniones | Alta | @cvalenciac |
 | [HU033](HU046) | Confirmar asistencia previa | Media | @cvalenciac |
