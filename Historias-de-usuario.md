@@ -11,6 +11,6 @@
 | [HU007](HU007) | Consultar estadísticas de asistencia | Media | @cvalenciac|
 | [HU008](HU008) | Registrar asistencia a reunión|  Alta | @cvalenciac |
 | [HU009](HU009) | Consultar historial de reuniones | Media | @mmolinae |
-| [HU0010](HU010) | Eliminar grupo de estudio | Alta | @bgarcias1 |
+| [HU010](HU010) | Eliminar grupo de estudio | Alta | @bgarcias1 |
 | [HU011](HU011) | Eliminar reunión | Alta | @mmolinae |
 | [HU012](HU012) | Buscar grupos por nombre| Alta | @cvalenciac |
