@@ -8,10 +8,10 @@ Sistema de gestión de grupos de estudio es una aplicación móvil que permite a
 
 | Integrantes | Correo | Rol |
 |---|---|---|
-| Miguel Angel Molina Espitia | mmolinae@ucentral.edu.co | Desarrollador |
-| Brenda Camila García Sanchez | bgarcias1@ucentral.edu.co | Desarrollador |
-| Carlos Andrés Valencia Cardenas | cvalenciac@ucentral.edu.co | Desarrollador |
-| Giovanny Alexander Briceño Riveros | gbricenor@ucentral.edu.co | Asesor |
+| Miguel Angel Molina Espitia | @mmolinae | Desarrollador |
+| Brenda Camila García Sanchez | @bgarcias1 | Desarrollador |
+| Carlos Andrés Valencia Cardenas | @cvalenciac | Desarrollador |
+| Giovanny Alexander Briceño Riveros | @gbricenor | Asesor |
 
 
 
