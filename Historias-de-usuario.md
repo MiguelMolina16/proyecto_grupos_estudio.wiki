@@ -1,12 +1,12 @@
 # Historias de Usuario
 
-| Código | Nombre | PU | Prioridad | Responsable |
+| Código | Nombre | Prioridad | Responsable |
 |---|---|---|---|---|
-| [HU001](HU001) | Crear grupo de estudio | M | Alta | Pendiente |
-| [HU002](HU002) | Gestionar integrantes del grupo | M | Alta | Pendiente |
-| [HU003](HU003) | Crear reunión | S | Alta | Pendiente |
-| [HU004](HU004) | Registrar asistencia | M | Alta | Pendiente |
-| [HU005](HU005) | Consultar información del grupo | S | Media | Pendiente |
-| [HU006](HU006) | Consultar historial de reuniones y asistencias | M | Media | Pendiente |
+| [HU001](HU001) | Consultar estadísticas de participación | Alta | @cvalenciac|
+| [HU002](HU002) | Ver lista de grupos e integrantes|  Alta | @cvalenciac |
+| [HU003](HU003) | Crear grupo de estudio | Alta | @mmolinae |
+| [HU004](HU004) | Aplicación Flutter conectada a backend | Alta | @bgarcias1 |
+| [HU005](HU005) | Modificar reunión existente | Media | @mmolinae |
+| [HU006](HU006) | Editar información de grupo | Media | @cvalenciac |
 
 PU = Puntos de Usuario.
