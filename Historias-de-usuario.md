@@ -18,14 +18,14 @@
 | [HU023](HU023) | Crear reunión asociada a grupo| Alta | @bgarcias1 |
 | [HU024](HU024) | Modificar reunión | Alta | @bgarcias1|
 | [HU025](HU025) | Eliminar reunión | Alta | @bgarcias1|
-| [HU026](HU025) | Consultar historial de reuniones | Media | @bgarcias1|
-| [HU029](HU025) | Consultar estadísticas de grupo  | Media | @bgarcias1|
-| [HU030](HU025) | Buscar grupos o estudiantes | Alta | @bgarcias1|
-| [HU031](HU025) | Consultar reuniones por fecha | Alta | @bgarcias1|
-| [HU032](HU025) | Consultar reuniones asistidas por estudiante | Alta | @bgarcias1|
-| [HU033](HU025) | Consultar historial de asistencia | Media | @bgarcias1|
-| [HU034](HU025) | Consulta docente | Alta | @bgarcias1|
-| [HU035](HU025) | Inicio de sesión | Alta | @bgarcias1|
-| [HU038](HU025) | Aplicación Flutter | Alta | @bgarcias1|
-| [HU039](HU025) | Eventos de asistencia | Media | @bgarcias1|
-| [HU040](HU025) | Repositorio GitHub | Media | @bgarcias1|
+| [HU026](HU026) | Consultar historial de reuniones | Media | @bgarcias1|
+| [HU029](HU029) | Consultar estadísticas de grupo  | Media | @bgarcias1|
+| [HU030](HU030) | Buscar grupos o estudiantes | Alta | @bgarcias1|
+| [HU031](HU031) | Consultar reuniones por fecha | Alta | @bgarcias1|
+| [HU032](HU032) | Consultar reuniones asistidas por estudiante | Alta | @bgarcias1|
+| [HU033](HU033) | Consultar historial de asistencia | Media | @bgarcias1|
+| [HU034](HU034) | Consulta docente | Alta | @bgarcias1|
+| [HU035](HU035) | Inicio de sesión | Alta | @bgarcias1|
+| [HU038](HU038) | Aplicación Flutter | Alta | @bgarcias1|
+| [HU039](HU039) | Eventos de asistencia | Media | @bgarcias1|
+| [HU040](HU040) | Repositorio GitHub | Media | @bgarcias1|
