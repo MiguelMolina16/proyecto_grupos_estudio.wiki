@@ -7,7 +7,7 @@ El siguiente backlog contiene las historias de usuario priorizadas para el desar
 | Código | Historia de Usuario (HU) | PHU* | Sprint 1 | Sprint 2 | Responsable |
 |:------:|--------------------------|:----:|:--------:|:--------:|-------------|
 | [HU001](#hu001) | Crear grupo | M | X | | Carlos |
-| [HU005](#hu005) | Ingresar | S | | X | Patero |
+| [HU005](#hu005) | Registrar asistencia a reunion| S | | X | Patero |
 
 ---
 
