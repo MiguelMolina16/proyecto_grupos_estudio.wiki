@@ -2,8 +2,8 @@
 
 | Código | Nombre | Prioridad | Responsable |
 |---|---|---|---|
-| [HU001](HU001) | Consultar estadísticas de participación | Media | @cvalenciac|
-| [HU002](HU002) | Ver lista de grupos e integrantes|  Media | @cvalenciac |
+| [HU001](HU001) | Registro de usuarios | Alta | @cvalenciac|
+| [HU002](HU002) | Inicio de sesión|  Alta | @cvalenciac |
 | [HU003](HU003) | Crear grupo de estudio | Alta | @mmolinae |
 | [HU004](HU004) | Editar información de grupo | Alta | @cvalenciac |
 | [HU005](HU005) | Registrar asistencia a reunión|  Alta | @mmolinae |
@@ -25,11 +25,11 @@
 | [HU021](HU021) | Consultar reuniones asistidas por estudiante | Alta | @bgarcias1|
 | [HU022](HU022) | Consultar historial de asistencia | Media | @bgarcias1|
 | [HU023](HU023) | Consulta docente | Alta | @bgarcias1|
-| [HU024](HU024) | Inicio de sesión | Alta | @bgarcias1|
+| [HU024](HU024) | Ver lista de grupos e integrantes | Media| @bgarcias1|
 | [HU025](HU025) | Aplicación Flutter | Alta | @bgarcias1|
 | [HU026](HU026) | Eventos de asistencia | Media | @bgarcias1|
 | [HU027](HU027) | Repositorio GitHub | Media | @bgarcias1|
-| [HU028](HU028) | Registro de usuarios | Alta | @cvalenciac |
+| [HU028](HU028) | Consultar estadísticas de participación | Media| @cvalenciac |
 | [HU029](HU029) | Recuperar contraseña | Alta | @cvalenciac |
 | [HU030](HU030) | Cambiar contraseña | Alta | @cvalenciac |
 | [HU031](HU031) | Cerrar sesión | Alta | @cvalenciac |
