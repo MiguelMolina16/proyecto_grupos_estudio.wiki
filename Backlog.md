@@ -1,4 +1,4 @@
-# 📋 Product Backlog
+# Product Backlog
 
 ## Product Backlog Priorizado
 
@@ -12,4 +12,4 @@ El siguiente backlog contiene las historias de usuario priorizadas para el desar
 
 ---
 
-## 📌 Historias de Usuario
+## Historias de Usuario
