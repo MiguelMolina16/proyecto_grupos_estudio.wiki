@@ -11,7 +11,7 @@
 | [HU007](HU007) | Buscar grupos por nombre| Alta | @mmolinae |
 | [HU008](HU008) | Buscar estudiantes por nombre | Media | @mmolinae |
 | [HU009](HU009) | Persistencia en base de datos |  Alta | @mmolinae |
-| [HU010](HU010) | Backend con Quarkus | Alta | @mmolinae |
+| [HU010](HU010) | Confirmar asistencia previa | Alta | @mmolinae |
 | [HU011](HU011) | Consultar información de grupo | Media | @bgarcias1 |
 | [HU012](HU012) | Agregar o retirar integrantes |  Alta | @bgarcias1 |
 | [HU013](HU013) | Modificar información de grupo | Alta | @bgarcias1 |
@@ -28,17 +28,17 @@
 | [HU024](HU024) | Ver lista de grupos e integrantes | Media| @bgarcias1|
 | [HU025](HU025) | Aplicación Flutter | Alta | @bgarcias1|
 | [HU026](HU026) | Eventos de asistencia | Media | @bgarcias1|
-| [HU027](HU027) | Repositorio GitHub | Media | @bgarcias1|
+| [HU027](HU027) | Editar perfil de usuario | Media | @bgarcias1|
 | [HU028](HU028) | Consultar estadísticas de participación | Media| @cvalenciac |
 | [HU029](HU029) | Recuperar contraseña | Alta | @cvalenciac |
 | [HU030](HU030) | Cambiar contraseña | Alta | @cvalenciac |
 | [HU031](HU031) | Cerrar sesión | Alta | @cvalenciac |
-| [HU032](HU032) | Notificación de reuniones | Alta | @cvalenciac |
-| [HU033](HU033) | Confirmar asistencia previa | Media | @cvalenciac |
-| [HU034](HU034) | Compartir material de estudio | Media | @cvalenciac |
-| [HU035](HU035) | Exportar estadísticas | Media | @cvalenciac |
-| [HU036](HU036) | Panel consolidado docente| Alta | @cvalenciac |
-| [HU037](HU037) | Solicitud para unirse a grupo | Alta | @cvalenciac |
-| [HU038](HU038) | Límite de integrantes | Media | @cvalenciac |
-| [HU039](HU039) | Editar perfil de usuario | Media | @cvalenciac |
+| [HU032](HU032) | Panel consolidado docente | Alta | @cvalenciac |
+
+
+
+
+
+
+
 
