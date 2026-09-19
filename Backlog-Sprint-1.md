@@ -68,7 +68,7 @@ Al finalizar el Sprint 1, el sistema deberá permitir:
 
 ## Estado del Sprint
 
-**Sprint:** 1
-**Estado:** En desarrollo
-**Historias de Usuario:** 3
-**Objetivo:** Completar las funcionalidades iniciales del sistema.
+**Sprint:1
+**Estado:En desarrollo
+**Historias de Usuario:3
+**Objetivo:Completar las funcionalidades iniciales del sistema.
