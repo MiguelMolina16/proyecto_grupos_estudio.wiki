@@ -4,7 +4,7 @@
 |---|---|---|---|
 | [HU001](HU001) | Registro de usuarios | Alta | @cvalenciac|
 | [HU002](HU002) | Inicio de sesión|  Alta | @cvalenciac |
-| [HU003](HU003) | Crear grupo de estudio | Alta | @mmolinae |
+| [HU003](HU003) | Crear grupo de estudio | Alta | @bgarcias1 |
 | [HU004](HU004) | Editar información de grupo | Alta | @cvalenciac |
 | [HU005](HU005) | Registrar asistencia a reunión|  Alta | @mmolinae |
 | [HU006](HU006) | Eliminar grupo de estudio | Alta | @mmolinae |
