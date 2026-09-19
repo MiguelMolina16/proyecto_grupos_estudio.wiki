@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><h1><span>Sprint 1</span></h1><h2><span>Objetivo del Sprint</span></h2><p class="isSelectedEnd"><span>Desarrollar las funcionalidades iniciales del sistema de grupos de estudio, permitiendo el registro de usuarios, la creación de grupos de estudio y el registro de asistencia a las reuniones.</span></p><h2><span>Historias de Usuario</span></h2>
 Código | Historia de Usuario | Prioridad | Responsable | Estado
--- | -- | -- | -- | --
+
 HU001 | Registrar usuario | 4 | @cvalenciac | Pendiente
 HU003 | Crear grupo de estudio | 4 | @bgarcias1 | Pendiente
 HU005 | Registrar asistencia a reunión | 6 | @mmolinae | Pendiente
