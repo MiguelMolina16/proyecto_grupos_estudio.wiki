@@ -7,24 +7,24 @@ Desarrollar las funcionalidades iniciales del sistema de grupos de estudio, perm
 ## Historias de Usuario
 
 
-### HU003 – Crear grupo de estudio
+### HU010 – Confirmar asistencia previa
 
 **Prioridad:** 6
 **Responsable:** @mmolinae
-**Estado:** 
+**Estado:** Pendiente
 
 ## Tareas del Sprint
 
 
 
-### HU003 – Crear grupo de estudio
+### HU010 – Confirmar asistencia previa
 
-- Diseñar el formulario para crear un grupo de estudio (nombre y descripción).
-- Crear el modelo de grupo de estudio con validaciones.
-- Implementar el endpoint de creación de grupos.
-- Mostrar el grupo creado en el listado de grupos existentes.
-- Validar campos obligatorios y mostrar mensajes de error al usuario.
-- Realizar pruebas de creación de grupos (casos válidos y erróneos).
+- Diseñar el formulario/pantalla para confirmar asistencia previa.
+- Crear el modelo de confirmación de asistencia.
+- Implementar el registro de confirmación (independiente del registro real).
+- Asociar la confirmación con el estudiante y la reunión.
+- Permitir consultar el número de confirmaciones por reunión.
+- Realizar pruebas de confirmación previa (casos válidos, duplicados y consulta).
 
 ## Criterios de Finalización
 
