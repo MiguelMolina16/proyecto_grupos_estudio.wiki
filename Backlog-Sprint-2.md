@@ -36,13 +36,13 @@ Desarrollar las funcionalidades iniciales del sistema de grupos de estudio, perm
 
 ## Resultado Esperado
 
-Al finalizar el Sprint 1, el sistema deberá permitir:
+Al finalizar el Sprint 2, el sistema deberá permitir:
 
 1. Registrar nuevos usuarios.
 2. Crear grupos de estudio.
 3. Registrar la asistencia de los usuarios a las reuniones.
 
-## Sprint 1
+## Sprint 2
 
 1. Estado: En desarrollo
 2. Historias de Usuario: 3
