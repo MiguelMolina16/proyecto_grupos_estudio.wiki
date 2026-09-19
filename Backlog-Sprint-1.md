@@ -66,9 +66,8 @@ Al finalizar el Sprint 1, el sistema deberá permitir:
 2. Crear grupos de estudio.
 3. Registrar la asistencia de los usuarios a las reuniones.
 
-## Estado del Sprint
+## Sprint 1
 
-**Sprint:1
-**Estado:En desarrollo
-**Historias de Usuario:3
-**Objetivo:Completar las funcionalidades iniciales del sistema.
+1. Estado: En desarrollo
+2. Historias de Usuario: 3
+3. Objetivos: Completar las funcionalidades iniciales del sistema.
