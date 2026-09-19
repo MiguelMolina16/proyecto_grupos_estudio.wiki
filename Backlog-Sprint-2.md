@@ -40,7 +40,7 @@ Al finalizar el Sprint 2, el sistema deberá permitir:
 
 1. Registrar nuevos usuarios.
 2. Crear grupos de estudio.
-3. Registrar la asistencia de los usuarios a las reuniones.
+3. Confirmar asistencia previa.
 
 ## Sprint 2
 
