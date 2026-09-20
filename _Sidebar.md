@@ -8,7 +8,6 @@
 
 - [Requerimientos](Requerimientos)
 - [Historias de usuario](Historias-de-usuario)
-- [Backlog](...)
 - [Backlog Sprint 1](Backlog-Sprint-1)
 
 
