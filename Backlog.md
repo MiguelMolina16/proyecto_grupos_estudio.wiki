@@ -19,4 +19,3 @@ El siguiente backlog contiene las historias de usuario priorizadas para el desar
 
 ---
 
-## Historias de Usuario
