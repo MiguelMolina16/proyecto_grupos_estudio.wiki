@@ -1,6 +1,3 @@
-# Spring 1
-
-# Sprint 1
 
 ## Objetivo del Sprint
 
