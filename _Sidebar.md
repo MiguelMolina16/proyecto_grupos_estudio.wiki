@@ -8,13 +8,13 @@
 
 - [Requerimientos](Requerimientos)
 - [Historias de usuario](Historias-de-usuario)
-- [Backlog Sprint 1](Backlog-Sprint-1)
+
 
 
 ### Desarrollo 
 
 - Spring 1
-
+- [Backlog Sprint 1](Backlog-Sprint-1)
 
 ### Diseño UML de la solución
 
