@@ -7,7 +7,7 @@ Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
 
 
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer?  |
-|---|---|---|---|
+|---|---|---|---|---|
 | [HU001](HU001) | @cvalenciac |  | | |
 | [HU003](HU003) | @bgarcias1 |  |  | |
 | [HU005](HU005) | @mmolinae |   |  | |
