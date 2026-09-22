@@ -1,7 +1,7 @@
 # Product Backlog Priorizado
 
 | Código | Historia de Usuario | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Responsable |
-|---|---|---|---|
+|---|---|---|---|---|---|---| 
 | [HU001](HU001) | Registro de usuarios | Alta | |  |  |  @cvalenciac|
 | [HU002](HU002) | Inicio de sesión|  Alta | |  |  |  @cvalenciac |
 | [HU003](HU003) | Crear grupo de estudio | Alta | |  |  |  @bgarcias1 |
