@@ -11,3 +11,20 @@ Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
 | [HU001](HU001) | @cvalenciac | Configure el entorno de trabajo y verifique la base de datos para empezar con el desarrollo de la (HU001)  | El bloqueante fue que me di cuenta que habia una tabla llamada estudiantes que interferia con el requerimiento de roles |tuvimos que crear una llamada usuarios para manejar el tipo de rol |
 | [HU003](HU003) | @bgarcias1 | Se diseño un formulario para crear el grupo de estudio para implementar el registro de usuarios  |Ninguno  | Terminar de asociar el grupo con el usuario creador y realizar las pruebas|
 | [HU005](HU005) | @mmolinae |  Ya se diseño tanto el backend como el frondend de Registrar asistencia a reunión además que se adelanto la base de datos y tablas de la HU009 | Ninguno | Terminar de hacer y registrar las pruebas |
+
+
+
+
+### Daily 2. Fecha: 23/09/2026 - Hora: 9:00 p.m.
+
+
+Invitados - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
+
+Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
+
+
+| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer?  |
+|---|---|---|---|---|
+| [HU001](HU001) | @cvalenciac | Termine de configurar el entorno y ajuste el frontend de la HU para que fuera mas acorde ademas de ajustar las tablas de la base de datos para ajustar los roles | El cors no me queria dejar configurar la base de datos |Tuve que eliminar el filtercors ya que se estaba conectando a un puerto especifico y no funcionaba para este caso |
+| [HU003](HU003) | @bgarcias1 ||||
+| [HU005](HU005) | @mmolinae |  | |  |
