@@ -27,7 +27,7 @@ Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
 |---|---|---|---|---|
 | [HU001](HU001) | @cvalenciac | Termine de configurar el entorno y ajuste el frontend de la HU para que fuera mas acorde ademas de ajustar las tablas de la base de datos para ajustar los roles | El cors no me queria dejar configurar la base de datos |Tuve que eliminar el filtercors ya que se estaba conectando a un puerto especifico y no funcionaba para este caso |
 | [HU003](HU003) | @bgarcias1 ||||
-| [HU005](HU005) | @mmolinae |  Se procedió a cambiar los nombres de los campos e incorporar los campos y tablas faltantes que permite unir el proyecto con lo desarrollado por los demás desarrolladores | actualmente se debe configurar los scripts tanto de back como de front para actualizarlos y ser puestos en el repositorio. | Proceder a realizar los ajustes de los scripts más la incorporación de los test mencionados por el asesor |
+| [HU005](HU005) | @mmolinae |  Se procedió a cambiar los nombres de los campos e incorporar los campos y tablas faltantes que permite unir el proyecto con lo desarrollado por los demás desarrolladores | actualmente se debe configurar los scripts tanto de back como de front para actualizarlos y ser puestos en el repositorio. | Proceder a realizar los ajustes de los scripts|
 
 
 
