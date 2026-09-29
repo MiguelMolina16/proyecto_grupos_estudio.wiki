@@ -44,4 +44,4 @@ Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
 |---|---|---|---|---|
 | [HU001](HU001) | @cvalenciac |  |  |
 | [HU003](HU003) | @bgarcias1 ||||
-| [HU005](HU005) | @mmolinae | Se realizaron los ajustes de los scripts y se subieron al repositorio  | dfgdf | dfgdfgfdg
+| [HU005](HU005) | @mmolinae | Se realizaron los ajustes de los scripts y se subieron al repositorio  | dfgdf | dfgdfgfdg |
