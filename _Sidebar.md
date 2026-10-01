@@ -27,7 +27,3 @@
 
 
 
-
-### Diseño UML de la solución
-
-- [Diseño UML de la solución](Diseno_UML_de_la_solucion)
