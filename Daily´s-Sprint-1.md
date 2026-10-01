@@ -45,3 +45,20 @@ Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
 | [HU001](HU001) | @cvalenciac |Se reviso los cambios hechos en el repositorio   | Ninguno |  Se está a la espera de saber la siguiente HU a realizar |
 | [HU003](HU003) | @bgarcias1 |Se finalizó la asociación del grupo con el usuario creador y se realizaron las pruebas de creación de grupos|Ninguno|Se está a la espera de saber la siguiente HU a realizar|
 | [HU005](HU005) | @mmolinae | Se realizaron los ajustes de los scripts y se subieron al repositorio  | Ninguno | Se está a la espera de saber la siguiente HU a realizar |
+
+
+
+
+### Daily 4. Fecha: 30/09/2026 - Hora: 9:00 p.m.
+
+
+Invitados - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
+
+Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
+
+
+| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer?  |
+|---|---|---|---|---|
+| [HU001](HU001) | @cvalenciac |Se subieron los ultimos cambios  | Ninguno |  Se está a la espera de las fechas del cronograma para escoger la Historia de usuario |
+| [HU003](HU003) | @bgarcias1 ||||
+| [HU005](HU005) | @mmolinae |   | |  |
