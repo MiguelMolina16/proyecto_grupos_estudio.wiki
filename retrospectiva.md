@@ -1,13 +1,13 @@
 # 🔄 Retrospectiva Scrum: Sprint [Número / Nombre]
 
-**Fecha:** 30 de Septiembre, 2026  
-**Facilitador:** [Nombre del Facilitador]  
+**Fecha:** 04 de Octubre, 2026  
+**Facilitador:** @vinnikam 
 **Equipo:** [Nombre del Equipo]  
 
 ---
 
 ## 📊 Resumen del Sprint
-*   **Objetivo del Sprint (Sprint Goal):** [Describe brevemente la meta principal del sprint]
+*   **Objetivo del Sprint (Sprint Goal):** Desarrollar las funcionalidades iniciales del sistema de grupos de estudio, permitiendo el registro de usuarios, la creación de grupos de estudio y el registro de asistencia a las reuniones.
 *   **Métricas Clave:**
     *   **Puntos de historia comprometidos:** [XX]
     *   **Puntos de historia terminados:** [XX]
