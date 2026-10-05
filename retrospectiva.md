@@ -4,7 +4,7 @@
 
 **Facilitador:** @vinnikam 
 
-**Equipo:** fdgdfg
+**Equipo:** proyecto_grupos_estudio
 
 ---
 
