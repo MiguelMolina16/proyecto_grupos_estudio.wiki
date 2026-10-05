@@ -25,7 +25,7 @@
 ### ⚓ 2. ¿Qué nos frenó o detuvo? (Anclas)
 *Bloqueos, cuellos de botella o inconvenientes que ralentizaron el ritmo de trabajo.*
 *   **[Dependencias]:** Detalles sobre retrasos por terceros o aprobaciones externas.
-*   **En la HU005 quedo pendiente la incorporación de las pruebas mencionadas por el asesor.
+*   En la HU005 quedo pendiente la incorporación de las pruebas mencionadas por el asesor.
 
 ### 🦈 3. ¿Qué peligros o riesgos detectamos? (Tiburones)
 *Riesgos latentes que podrían convertirse en problemas graves en los próximos sprints si no los atendemos.*
