@@ -1,8 +1,8 @@
 # 🔄 Retrospectiva Scrum: Sprint [Número / Nombre]
 
 **Fecha:** 04 de Octubre, 2026  
-**Facilitador: @vinnikam 
-**Equipo: 
+**Facilitador:** @vinnikam 
+**Equipo:** 
 
 ---
 
