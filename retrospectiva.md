@@ -2,7 +2,7 @@
 
 **Fecha:** 04 de Octubre, 2026  
 **Facilitador:** @vinnikam 
-**Equipo:** 
+**Equipo:** fdgdfg
 
 ---
 
