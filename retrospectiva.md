@@ -1,4 +1,4 @@
-# 🔄 Retrospectiva Scrum: Sprint [Número / Nombre]
+# 🔄 Retrospectiva Scrum: Sprint [1 / Nombre]
 
 **Fecha:** 04 de Octubre, 2026  
 
