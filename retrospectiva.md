@@ -25,6 +25,8 @@
 *   **[Categoría / Proceso]:** Explicación breve de lo que funcionó.
 *   **[Herramienta / Comunicación]:** Otro punto fuerte del sprint.
 
+
+@cvalenciac
 *   **[Arquitectura]:** El nuevo uso de quarkus me impulso a aprender mas sobre el framework y poder expandir mis conocimientos y experiencia asi como flutter para el frontend.
 
 *   **[Frontend]:** El avance fue progresivo pero impactante , al ver la diferencia con las primeras versiones nos motivo a avanzar cada vez mas.
@@ -33,11 +35,15 @@
 *Bloqueos, cuellos de botella o inconvenientes que ralentizaron el ritmo de trabajo.*
 *   **[Dependencias]:** Detalles sobre retrasos por terceros o aprobaciones externas.
 *   En la HU005 quedo pendiente la incorporación de las pruebas mencionadas por el asesor.
+
+cvalenciac
 *   Permisos en la base de datos no me dejaban avanzar, pero despues fue solucionado
 
 ### 🦈 3. ¿Qué peligros o riesgos detectamos? (Tiburones)
 *Riesgos latentes que podrían convertirse en problemas graves en los próximos sprints si no los atendemos.*
 *   **[Riesgo]:** Falta de documentación o dependencias críticas de una sola persona (Bus factor).
+
+cvalenciac
 *   Falta de reuniones para ver la continuidad de los requerimientos y falla de versiones
 
 ---
@@ -47,8 +53,8 @@
 *   [Idea 1] -> Propuesta para mitigar [Ancla X]
 *   [Idea 2] -> Propuesta para mejorar la dinámica diaria
 
-
-*   [Idea 1] -> Hacer una reunion semanal para ver el progreso grupal e individual[Ancla X]
+cvalenciac
+*   [Idea 3] -> Hacer una reunion semanal para ver el progreso grupal e individual[Ancla X]
 
 ---
 
@@ -60,7 +66,6 @@ Para que la retrospectiva sea efectiva, estas son las acciones concretas e inmed
 | :-: | :--- | :--- | :--- |
 | 1 | Automatizar las pruebas del módulo de login | @DesarrolladorA | Reducir el tiempo de QA a la mitad |
 | 2 | Definir los DoD (Definition of Done) antes del Planning | @ProductOwner | Lista visible en el tablero de Jira |
-
 | 3 | Fijarse mas en los criterios de los requerimientos funcionales | @cvalenciac | Funcionalidades mas completas |
 ---
 
