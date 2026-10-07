@@ -21,17 +21,24 @@
 
 ### ⛵ 1. ¿Qué nos impulsó a avanzar? (Viento en las velas)
 *Acciones, procesos o herramientas que funcionaron muy bien y nos ayudaron a lograr los objetivos.*
+
 *   **[Categoría / Proceso]:** Explicación breve de lo que funcionó.
 *   **[Herramienta / Comunicación]:** Otro punto fuerte del sprint.
+
+*   **[Arquitectura]:** El nuevo uso de quarkus me impulso a aprender mas sobre el framework y poder expandir mis conocimientos y experiencia asi como flutter para el frontend.
+
+*   **[Frontend]:** El avance fue progresivo pero impactante , al ver la diferencia con las primeras versiones nos motivo a avanzar cada vez mas.
 
 ### ⚓ 2. ¿Qué nos frenó o detuvo? (Anclas)
 *Bloqueos, cuellos de botella o inconvenientes que ralentizaron el ritmo de trabajo.*
 *   **[Dependencias]:** Detalles sobre retrasos por terceros o aprobaciones externas.
 *   En la HU005 quedo pendiente la incorporación de las pruebas mencionadas por el asesor.
+*   Permisos en la base de datos no me dejaban avanzar, pero despues fue solucionado
 
 ### 🦈 3. ¿Qué peligros o riesgos detectamos? (Tiburones)
 *Riesgos latentes que podrían convertirse en problemas graves en los próximos sprints si no los atendemos.*
 *   **[Riesgo]:** Falta de documentación o dependencias críticas de una sola persona (Bus factor).
+*   Falta de reuniones para ver la continuidad de los requerimientos y falla de versiones
 
 ---
 
@@ -39,6 +46,9 @@
 *Lista de propuestas e ideas sugeridas por el equipo para solucionar las anclas o mitigar los tiburones.*
 *   [Idea 1] -> Propuesta para mitigar [Ancla X]
 *   [Idea 2] -> Propuesta para mejorar la dinámica diaria
+
+
+*   [Idea 1] -> Hacer una reunion semanal para ver el progreso grupal e individual[Ancla X]
 
 ---
 
@@ -51,6 +61,7 @@ Para que la retrospectiva sea efectiva, estas son las acciones concretas e inmed
 | 1 | Automatizar las pruebas del módulo de login | @DesarrolladorA | Reducir el tiempo de QA a la mitad |
 | 2 | Definir los DoD (Definition of Done) antes del Planning | @ProductOwner | Lista visible en el tablero de Jira |
 
+| 3 | Fijarse mas en los criterios de los requerimientos funcionales | @cvalenciac | Funcionalidades mas completas |
 ---
 
 ## 💬 Notas y Conclusiones del Equipo
@@ -60,6 +71,17 @@ Para que la retrospectiva sea efectiva, estas son las acciones concretas e inmed
 ## PREGUNTAS OBLIGATORIAS A RESPONDER
 
 Que hicimos bien??
+
+El aprender las nuevas tecnologias y herramientas que nos propusieron , siento que nos acomplamos muy bien 
+
 Que no hicimos tan bien??
+
+No tener mas reuniones seguidas
+
 Que debemos mantener ??
+
+Ganas de aprender 
+
 Que debemos evitar ??
+
+Debemos evitar perder tiempo en cosas que no aportan al momento 
