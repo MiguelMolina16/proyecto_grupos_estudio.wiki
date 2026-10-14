@@ -11,9 +11,9 @@
 ## 📊 Resumen del Sprint
 *   **Objetivo del Sprint (Sprint Goal):** Desarrollar las funcionalidades iniciales del sistema de grupos de estudio, permitiendo el registro de usuarios, la creación de grupos de estudio y el registro de asistencia a las reuniones.
 *   **Métricas Clave:**
-    *   **Puntos de historia comprometidos:** [XX]
-    *   **Puntos de historia terminados:** [XX]
-    *   **Velocidad del equipo:** [XX]
+    *   **Puntos de historia comprometidos:** Total de puntos de las historias de usuario planificadas al inicio del sprint.
+    *   **Puntos de historia terminados:** Total de puntos de las historias de usuario completadas al finalizar el sprint 
+    *   **Velocidad del equipo:** Total de puntos de historia completados durante el sprint.
 
 ---
 
@@ -32,6 +32,9 @@
 
 *   **[Frontend]:** El avance fue progresivo pero impactante , al ver la diferencia con las primeras versiones nos motivo a avanzar cada vez mas.
 
+@bgarcias1
+*   **Funcionalidad** Trabajar en la funcionalidad de la creación de los grupos de estudio me permitió comprender mejor cómo integrar las funcionalidades del sistema con las tecnologías utilizadas en el proyecto.
+
 ### ⚓ 2. ¿Qué nos frenó o detuvo? (Anclas)
 *Bloqueos, cuellos de botella o inconvenientes que ralentizaron el ritmo de trabajo.*
 
@@ -41,6 +44,9 @@
 @cvalenciac
 *   Permisos en la base de datos no me dejaban avanzar, pero despues fue solucionado
 
+@bgarcias1
+*   La necesidad de verificar que se cumpla con los requerimientos establecidos.
+
 ### 🦈 3. ¿Qué peligros o riesgos detectamos? (Tiburones)
 *Riesgos latentes que podrían convertirse en problemas graves en los próximos sprints si no los atendemos.*
 
@@ -49,6 +55,9 @@
 
 @cvalenciac
 *   Falta de reuniones para ver la continuidad de los requerimientos y falla de versiones
+
+@bgarcias1
+*   Tal vez correr el riesgo de que se acumulen las Historias de Usuario o requieran más tiempo del estimado.
 
 ---
 
@@ -63,6 +72,8 @@
 @cvalenciac
 *   [Idea 3] -> Hacer una reunion semanal para ver el progreso grupal e individual[Ancla X]
 
+@bgarcias1
+*   [Idea 4] -> Realizar las pruebas de integración entre el fronted, backend y la base de datos antes de dar por terminada la funcionalidad.
 ---
 
 ## 🎯 Plan de Acción (Action Items)
@@ -72,7 +83,7 @@ Para que la retrospectiva sea efectiva, estas son las acciones concretas e inmed
 | # | Acción Concreta | Responsable (Owner) | Criterio de Aceptación / Éxito |
 | :-: | :--- | :--- | :--- |
 | 1 | Concertar con el asesor  las HU del siguiente sprint que veamos más viables para poder implementar | @mmolinae | Cumplimiento de la entrega del sprint |
-| 2 | Definir los DoD (Definition of Done) antes del Planning | @ProductOwner | Lista visible en el tablero de Jira |
+| 2 | Realizar reuniones de seguimiento para revisar los avances y así verificar el cumplimiento de los requerimientos y detectar las dificultades a tiempo.  | @bgarcias1 | Cumplir con las reuniones acordadas para identificar de manera oportuna los bloqueos y mantener actualizado el progreso. |
 | 3 | Fijarse mas en los criterios de los requerimientos funcionales | @cvalenciac | Funcionalidades mas completas |
 ---
 
