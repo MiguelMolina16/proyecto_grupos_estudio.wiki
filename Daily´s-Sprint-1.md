@@ -61,4 +61,4 @@ Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
 |---|---|---|---|---|
 | [HU001](HU001) | @cvalenciac |Se subieron los ultimos cambios a la rama correspondiente | Ninguno |  Se está a la espera de las fechas del cronograma para escoger la Historia de usuario |
 | [HU003](HU003) | @bgarcias1 ||||
-| [HU005](HU005) | @mmolinae |   | |  |
+| [HU005](HU005) | @mmolinae | Se subio lo últimos cambios realizados  | Ninguno | Se está a la espera de los siguientes desarrollos  |
