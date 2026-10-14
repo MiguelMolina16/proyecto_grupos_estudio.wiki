@@ -43,7 +43,9 @@
 
 ### 🦈 3. ¿Qué peligros o riesgos detectamos? (Tiburones)
 *Riesgos latentes que podrían convertirse en problemas graves en los próximos sprints si no los atendemos.*
-*   **[Riesgo]:** Falta de documentación o dependencias críticas de una sola persona (Bus factor).
+
+@mmolinae
+*   **El tiempo:** Quizás si nos empiezan a pedir demasiadas HU para un solo sprint puede llegar a ser saturante y poco viable de ser cumplido.
 
 cvalenciac
 *   Falta de reuniones para ver la continuidad de los requerimientos y falla de versiones
