@@ -47,7 +47,7 @@
 @mmolinae
 *   **El tiempo:** Quizás si nos empiezan a pedir demasiadas HU para un solo sprint puede llegar a ser saturante y poco viable de ser cumplido.
 
-cvalenciac
+@cvalenciac
 *   Falta de reuniones para ver la continuidad de los requerimientos y falla de versiones
 
 ---
