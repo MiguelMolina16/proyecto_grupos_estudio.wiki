@@ -71,7 +71,7 @@ Para que la retrospectiva sea efectiva, estas son las acciones concretas e inmed
 
 | # | Acción Concreta | Responsable (Owner) | Criterio de Aceptación / Éxito |
 | :-: | :--- | :--- | :--- |
-| 1 | Automatizar las pruebas del módulo de login | @DesarrolladorA | Reducir el tiempo de QA a la mitad |
+| 1 | Concertar con el asesor  las HU del siguiente sprint que veamos más viables para poder implementar | @mmolinae | Cumplimiento de la entrega del sprint |
 | 2 | Definir los DoD (Definition of Done) antes del Planning | @ProductOwner | Lista visible en el tablero de Jira |
 | 3 | Fijarse mas en los criterios de los requerimientos funcionales | @cvalenciac | Funcionalidades mas completas |
 ---
