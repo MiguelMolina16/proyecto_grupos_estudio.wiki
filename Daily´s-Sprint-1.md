@@ -60,5 +60,5 @@ Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer?  |
 |---|---|---|---|---|
 | [HU001](HU001) | @cvalenciac |Se subieron los ultimos cambios a la rama correspondiente | Ninguno |  Se está a la espera de las fechas del cronograma para escoger la Historia de usuario |
-| [HU003](HU003) | @bgarcias1 ||||
+| [HU003](HU003) | @bgarcias1 |Se subieron los últimos cambios realizados|Ninguno|Se está a la espera de asignación de Historia de Usuario|
 | [HU005](HU005) | @mmolinae | Se subio lo últimos cambios realizados  | Ninguno | Se está a la espera de los siguientes desarrollos  |
