@@ -54,10 +54,13 @@
 
 ## 💡 Ideas de Mejora (Brainstorming)
 *Lista de propuestas e ideas sugeridas por el equipo para solucionar las anclas o mitigar los tiburones.*
-*   [Idea 1] -> Propuesta para mitigar [Ancla X]
+
+@mmolinae
+*   [Idea 1] -> Proponer al asesor las HU que consideramos deben ser las que siguen y que consideramos si podemos cumplir para un sprint.
+
 *   [Idea 2] -> Propuesta para mejorar la dinámica diaria
 
-cvalenciac
+@cvalenciac
 *   [Idea 3] -> Hacer una reunion semanal para ver el progreso grupal e individual[Ancla X]
 
 ---
