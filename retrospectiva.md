@@ -24,7 +24,7 @@
 
 
 @mmolinae
-*   **[Las herramientas]:** La unión de quarkus y flutter mediante visual studio code funcionó perfectamente, aunque el asesor sugería utilizar otro editor, se observó que no hubo necesidad de utilizarlo sino que con visual studio se logró integrar todo de manera correcta sin problemas e incluso sirviendo en los tres principales sistemas operativos.
+*   **Las herramientas:** La unión de quarkus y flutter mediante visual studio code funcionó perfectamente, aunque el asesor sugería utilizar otro editor, se observó que no hubo necesidad de utilizarlo sino que con visual studio se logró integrar todo de manera correcta sin problemas e incluso sirviendo en los tres principales sistemas operativos.
 
 
 @cvalenciac
@@ -34,10 +34,11 @@
 
 ### ⚓ 2. ¿Qué nos frenó o detuvo? (Anclas)
 *Bloqueos, cuellos de botella o inconvenientes que ralentizaron el ritmo de trabajo.*
-*   **[Dependencias]:** Detalles sobre retrasos por terceros o aprobaciones externas.
+
+@mmolinae
 *   En la HU005 quedo pendiente la incorporación de las pruebas mencionadas por el asesor.
 
-cvalenciac
+@cvalenciac
 *   Permisos en la base de datos no me dejaban avanzar, pero despues fue solucionado
 
 ### 🦈 3. ¿Qué peligros o riesgos detectamos? (Tiburones)
