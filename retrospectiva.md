@@ -22,8 +22,9 @@
 ### ⛵ 1. ¿Qué nos impulsó a avanzar? (Viento en las velas)
 *Acciones, procesos o herramientas que funcionaron muy bien y nos ayudaron a lograr los objetivos.*
 
-*   **[Categoría / Proceso]:** Explicación breve de lo que funcionó.
-*   **[Herramienta / Comunicación]:** Otro punto fuerte del sprint.
+
+@mmolinae
+*   **[Las herramientas]:** La unión de quarkus y flutter mediante visual studio code funcionó perfectamente, aunque el asesor sugería utilizar otro editor, se observó que no hubo necesidad de utilizarlo sino que con visual studio se logró integrar todo de manera correcta sin problemas e incluso sirviendo en los tres principales sistemas operativos.
 
 
 @cvalenciac
