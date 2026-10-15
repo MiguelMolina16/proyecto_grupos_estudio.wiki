@@ -17,5 +17,26 @@ El siguiente backlog contiene las historias de usuario priorizadas para el desar
 | [HU009](HU009) | Persistencia en base de datos |  5 | |  |  |  @mmolinae |
 | [HU010](HU010) | Confirmar asistencia previa | 4 | |  |  |  @mmolinae |
 
+| [HU011](HU011) | Consultar información de grupo | 3 |  |  |  |  @bgarcias1 |
+| [HU012](HU012) | Agregar o retirar integrantes |  4 |  |  |  |  @bgarcias1 |
+| [HU013](HU013) | Modificar información de grupo | 4 |  |  |  |  @bgarcias1 |
+| [HU014](HU014) | Crear reunión asociada a grupo| 3 |  |  |  |  @bgarcias1 |
+| [HU015](HU015) | Modificar reunión | 4 |  |  |  |  @bgarcias1|
+| [HU016](HU016) | Eliminar reunión | 4 |  |  |  |  @bgarcias1|
+| [HU017](HU017) | Consultar historial de reuniones | 3 |  |  |  |  @bgarcias1|
+| [HU018](HU018) | Consultar estadísticas de grupo  | 2 |  |  |  |  @bgarcias1|
+| [HU019](HU019) | Buscar grupos o estudiantes | 4 |  |  |  |  @bgarcias1|
+| [HU020](HU020) | Consultar reuniones por fecha | 4 |  |  |  |  @bgarcias1|
+| [HU021](HU021) | Consultar reuniones asistidas por estudiante | 4 |  |  |  |  @bgarcias1|
+| [HU022](HU022) | Consultar historial de asistencia | 3 | |  |  |   @bgarcias1|
+| [HU023](HU023) | Consulta docente | 4 |  |  |  |  @bgarcias1|
+| [HU024](HU024) | Ver lista de grupos e integrantes | 4 |  |  |  |  @cvalenciac|
+| [HU025](HU025) | Cerrar sesión | 5 |  |  |  |  @cvalenciac|
+| [HU026](HU026) | Panel consolidado docente | 3 |  |  |  |  @cvalenciac|
+| [HU027](HU027) | Editar perfil de usuario | 4 |  |  |  |  @cvalenciac|
+| [HU028](HU028) | Consultar estadísticas de participación | 3 |  |  |  |  @cvalenciac |
+| [HU029](HU029) | Recuperar contraseña | 5 |  |  |  |  @cvalenciac |
+| [HU030](HU030) | Cambiar contraseña | 5 |  |  |  |  @cvalenciac |
+
 ---
 
