@@ -12,7 +12,7 @@ El siguiente backlog contiene las historias de usuario priorizadas para el desar
 | [HU004](HU004) | Editar información de grupo | 3 |  |  |  |  @cvalenciac |
 | [HU005](HU005) | Registrar asistencia a reunión|  4 | X |  |  |  @mmolinae |
 | [HU006](HU006) | Eliminar grupo de estudio | 3 | |  |  |  @mmolinae |
-| [HU007](HU007) | Buscar grupos por nombre| Alta | 3 |  |  |  @mmolinae |
+| [HU007](HU007) | Buscar grupos por nombre| 3 |  |  |  |  @mmolinae |
 | [HU008](HU008) | Buscar estudiantes por nombre | 3 | |  |  |  @mmolinae |
 | [HU009](HU009) | Persistencia en base de datos |  5 | |  |  |  @mmolinae |
 | [HU010](HU010) | Confirmar asistencia previa | 4 | |  |  |  @mmolinae |
