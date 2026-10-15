@@ -16,7 +16,6 @@ El siguiente backlog contiene las historias de usuario priorizadas para el desar
 | [HU008](HU008) | Buscar estudiantes por nombre | 3 | |  |  |  @mmolinae |
 | [HU009](HU009) | Persistencia en base de datos |  5 | |  |  |  @mmolinae |
 | [HU010](HU010) | Confirmar asistencia previa | 4 | |  |  |  @mmolinae |
-
 | [HU011](HU011) | Consultar información de grupo | 3 |  |  |  |  @bgarcias1 |
 | [HU012](HU012) | Agregar o retirar integrantes |  4 |  |  |  |  @bgarcias1 |
 | [HU013](HU013) | Modificar información de grupo | 4 |  |  |  |  @bgarcias1 |
