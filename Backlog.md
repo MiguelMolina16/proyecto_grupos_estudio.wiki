@@ -6,7 +6,7 @@ El siguiente backlog contiene las historias de usuario priorizadas para el desar
 
 | Código | Historia de Usuario | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Responsable |
 |---|---|---|---|---|---|---| 
-| [HU001](HU001) | Registro de usuarios | Alta | 4 | X |  |  @cvalenciac|
+| [HU001](HU001) | Registro de usuarios | Alta |4 | X |  |  @cvalenciac|
 | [HU002](HU002) | Inicio de sesión|  Alta | |  |  |  @cvalenciac |
 | [HU003](HU003) | Crear grupo de estudio | Alta | 4 | X |  |  @bgarcias1 |
 | [HU004](HU004) | Editar información de grupo | Alta |  |  |  |  @cvalenciac |
