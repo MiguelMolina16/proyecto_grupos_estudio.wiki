@@ -51,8 +51,8 @@ Desarrollar las funcionalidades iniciales del sistema de grupos de estudio, perm
 
 ### HU028 – Gestión de tareas y consulta de estadísticas de participación
 
-* Registro de tareas: Permitir crear y asignar una tarea a un integrante específico dentro de una reunión.
-* Gestión de estado: Permitir marcar una tarea como completada o pendiente.
+* Registro de tareas: Permitir crear una tarea dentro de una reunión y asignarla a un integrante específico o a todos los integrantes del grupo de una sola vez.
+* Gestión de estado: Permitir cmarcar una tarea asignada como completada o pendiente.
 * Selección para consulta: Seleccionar un grupo y luego un integrante para ver su información.
 * Visualización de asistencia: Mostrar el total de reuniones del grupo, las asistencias del integrante y su porcentaje de asistencia.
 * Visualización de tareas: Mostrar el total de tareas asignadas, las tareas completadas y su porcentaje de cumplimiento.
