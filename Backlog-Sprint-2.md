@@ -1,4 +1,13 @@
-# Sprint 2
+## Product Backlog Priorizado
+
+El siguiente backlog contiene las historias de usuario priorizadas para el desarrollo del proyecto. Cada historia está asociada a un sprint y a un responsable.
+
+| Código | Historia de Usuario (HU) | PHU* | Sprint 1 | Sprint 2 | Responsable |
+|:------:|--------------------------|:----:|:--------:|:--------:|-------------|
+| [HU001](HU014) | Crear reunión asociada a grupo | 3 | X | | @cvalenciac |
+| [HU003](HU020) | Consultar reuniones por fecha | 4 | X | | @bgarcias1 |
+| [HU005](HU028) | Consultar estadísticas de participación | 3 |X |  | @mmolinae |
+
 
 ## Objetivo del Sprint
 
@@ -6,25 +15,45 @@ Desarrollar las funcionalidades iniciales del sistema de grupos de estudio, perm
 
 ## Historias de Usuario
 
+### HU014 – Crear reunión asociada a grupo
 
-### HU010 – Confirmar asistencia previa
-
-**Prioridad:** 6
-**Responsable:** @mmolinae
+**Prioridad:** 3
+**Responsable:** @cvalenciac
 **Estado:** Pendiente
+
+### HU020 – Consultar reuniones por fecha
+
+**Prioridad:** 4
+**Responsable:** @bgarcias1
+**Estado:** Pendiente
+
+### HU028 – Consultar estadísticas de participación
+
+**Prioridad:** 3
+**Responsable:** @mmolinae
+**Estado:** Finalizado
 
 ## Tareas del Sprint
 
+### HU014 – Crear reunión asociada a grupo
 
+* Seleccionar grupo.
+* Registrar fecha, hora, lugar/modalidad y descripción.
+* Validar existencia de grupo y fecha.
+* Registrar si válido, informar
 
-### HU010 – Confirmar asistencia previa
+### HU020 – Consultar reuniones por fecha
 
-- Diseñar el formulario/pantalla para confirmar asistencia previa.
-- Crear el modelo de confirmación de asistencia.
-- Implementar el registro de confirmación (independiente del registro real).
-- Asociar la confirmación con el estudiante y la reunión.
-- Permitir consultar el número de confirmaciones por reunión.
-- Realizar pruebas de confirmación previa (casos válidos, duplicados y consulta).
+* Ingresar fecha o rango.
+* Validar que fecha inicial no sea posterior a final.
+* Mostrar reuniones coincidentes.
+* Informar si no hay resultados.
+
+### HU028 – Consultar estadísticas de participación
+
+* Seleccionar grupo y luego integrante.
+* Mostrar total de reuniones, asistencias y porcentaje.
+* Si no hay reuniones, mostrar porcentaje 0% y mensaje explícito.
 
 ## Criterios de Finalización
 
@@ -36,16 +65,14 @@ Desarrollar las funcionalidades iniciales del sistema de grupos de estudio, perm
 
 ## Resultado Esperado
 
-Al finalizar el Sprint 2, el sistema deberá permitir:
+Al finalizar el Sprint 1, el sistema deberá permitir:
 
 1. Registrar nuevos usuarios.
 2. Crear grupos de estudio.
-3. Confirmar asistencia previa.
+3. Registrar la asistencia de los usuarios a las reuniones.
 
 ## Sprint 2
 
 1. Estado: En desarrollo
 2. Historias de Usuario: 3
 3. Objetivos: Completar las funcionalidades iniciales del sistema.
-
-
