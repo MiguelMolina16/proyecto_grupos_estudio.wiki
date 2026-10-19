@@ -29,7 +29,7 @@
 | [HU025](HU025) | Cerrar sesión | Alta | @cvalenciac|
 | [HU026](HU026) | Panel consolidado docente | Media | @cvalenciac|
 | [HU027](HU027) | Editar perfil de usuario | Media | @cvalenciac|
-| [HU028](HU028) | Consultar estadísticas de participación | Media| @cvalenciac |
+| [HU028](HU028) | Gestión de tareas y consulta de estadísticas de participación | Media| @mmolinae|
 | [HU029](HU029) | Recuperar contraseña | Alta | @cvalenciac |
 | [HU030](HU030) | Cambiar contraseña | Alta | @cvalenciac |
 
