@@ -27,7 +27,7 @@ Desarrollar las funcionalidades iniciales del sistema de grupos de estudio, perm
 **Responsable:** @bgarcias1
 **Estado:** Pendiente
 
-### HU028 – Consultar estadísticas de participación
+### HU028 – Gestión de tareas y consulta de estadísticas de participación
 
 **Prioridad:** 3
 **Responsable:** @mmolinae
