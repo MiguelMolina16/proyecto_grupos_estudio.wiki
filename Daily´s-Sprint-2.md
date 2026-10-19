@@ -10,4 +10,4 @@ Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
 |---|---|---|---|---|
 | [HU014](HU014) | @cvalenciac |   | |
 | [HU020](HU020) | @bgarcias1 |   |  | |
-| [HU005](HU028) | @mmolinae |    |  |  |
+| [HU028](HU028) | @mmolinae |    |  |  |
