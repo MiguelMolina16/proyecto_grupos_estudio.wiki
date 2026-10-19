@@ -31,7 +31,7 @@ Desarrollar las funcionalidades iniciales del sistema de grupos de estudio, perm
 
 **Prioridad:** 3
 **Responsable:** @mmolinae
-**Estado:** Finalizado
+**Estado:** Pendiente
 
 ## Tareas del Sprint
 
