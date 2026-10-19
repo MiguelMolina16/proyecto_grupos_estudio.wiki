@@ -4,9 +4,9 @@ El siguiente backlog contiene las historias de usuario priorizadas para el desar
 
 | Código | Historia de Usuario (HU) | PHU* | Sprint 1 | Sprint 2 | Responsable |
 |:------:|--------------------------|:----:|:--------:|:--------:|-------------|
-| [HU001](HU014) | Crear reunión asociada a grupo | 3 | X | | @cvalenciac |
-| [HU003](HU020) | Consultar reuniones por fecha | 4 | X | | @bgarcias1 |
-| [HU005](HU028) | Consultar estadísticas de participación | 3 |X |  | @mmolinae |
+| [HU014](HU014) | Crear reunión asociada a grupo | 3 | X | | @cvalenciac |
+| [HU020](HU020) | Consultar reuniones por fecha | 4 | X | | @bgarcias1 |
+| [HU028](HU028) | Consultar estadísticas de participación | 3 |X |  | @mmolinae |
 
 
 ## Objetivo del Sprint
