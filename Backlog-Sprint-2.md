@@ -49,11 +49,14 @@ Desarrollar las funcionalidades iniciales del sistema de grupos de estudio, perm
 * Mostrar reuniones coincidentes.
 * Informar si no hay resultados.
 
-### HU028 – Consultar estadísticas de participación
+### HU028 – Gestión de tareas y consulta de estadísticas de participación
 
-* Seleccionar grupo y luego integrante.
-* Mostrar total de reuniones, asistencias y porcentaje.
-* Si no hay reuniones, mostrar porcentaje 0% y mensaje explícito.
+* Registro de tareas: Permitir crear y asignar una tarea a un integrante específico dentro de una reunión.
+* Gestión de estado: Permitir marcar una tarea como completada o pendiente.
+* Selección para consulta: Seleccionar un grupo y luego un integrante para ver su información.
+* Visualización de asistencia: Mostrar el total de reuniones del grupo, las asistencias del integrante y su porcentaje de asistencia.
+* Visualización de tareas: Mostrar el total de tareas asignadas, las tareas completadas y su porcentaje de cumplimiento.
+* Manejo de vacíos: Si el grupo no tiene reuniones o el integrante no tiene tareas, mostrar un porcentaje del 0% con un mensaje explícito.
 
 ## Criterios de Finalización
 
@@ -65,11 +68,11 @@ Desarrollar las funcionalidades iniciales del sistema de grupos de estudio, perm
 
 ## Resultado Esperado
 
-Al finalizar el Sprint 1, el sistema deberá permitir:
+Al finalizar el Sprint 2, el sistema deberá permitir:
 
-1. Registrar nuevos usuarios.
-2. Crear grupos de estudio.
-3. Registrar la asistencia de los usuarios a las reuniones.
+1. Crear reunión asociada a grupo
+2. Consultar reuniones por fecha.
+3. Gestión de tareas y consulta de estadísticas de participación.
 
 ## Sprint 2
 
