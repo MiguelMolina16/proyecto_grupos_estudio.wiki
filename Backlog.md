@@ -33,7 +33,7 @@ El siguiente backlog contiene las historias de usuario priorizadas para el desar
 | [HU025](HU025) | Cerrar sesión | 5 |  |  |  |  @cvalenciac|
 | [HU026](HU026) | Panel consolidado docente | 3 |  |  |  |  @cvalenciac|
 | [HU027](HU027) | Editar perfil de usuario | 4 |  |  |  |  @cvalenciac|
-| [HU028](HU028) | Gestión de tareas y consulta de estadísticas de participación | 3 |  | X |  |  @cvalenciac |
+| [HU028](HU028) | Gestión de tareas y consulta de estadísticas de participación | 3 |  | X |  |  @mmolinae |
 | [HU029](HU029) | Recuperar contraseña | 5 |  |  |  |  @cvalenciac |
 | [HU030](HU030) | Cambiar contraseña | 5 |  |  |  |  @cvalenciac |
 
