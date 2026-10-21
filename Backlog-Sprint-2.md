@@ -1,3 +1,28 @@
+### Daily 1. Fecha: 18/10/2026 - Hora: 9:00 p.m.
+
+Invitados - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
+
+Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
+
+| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|---|---|---|---|---|
+| [HU014](HU014) | @cvalenciac | Se revisó la estructura del proyecto y se inició el desarrollo de la funcionalidad para crear reuniones asociadas a un grupo de estudio. Se realizaron ajustes en el backend para validar los datos de la reunión y comprobar que el grupo seleccionado exista. | Se identificó que era necesario conectar correctamente el formulario con los servicios del backend y verificar la disponibilidad de los grupos. | Continuar con el formulario de creación de reuniones, conectar las peticiones al backend y realizar pruebas de funcionamiento. |
+|  | @bgarcias1 |  |  |  |
+|  | @mmolinae |  |  |  |
+
+### Daily 2. Fecha: 19/10/2026 - Hora: 9:00 p.m.
+
+Invitados - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
+
+Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
+
+| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|---|---|---|---|---|
+| [HU014](HU014) | @cvalenciac | Se implementó el formulario para crear reuniones asociadas a grupos de estudio, incluyendo la selección del grupo, fecha, hora, lugar o modalidad y descripción. También se agregaron los métodos para consultar los grupos y enviar los datos de la reunión al backend. Se integró la nueva pantalla en la navegación principal y se verificó la compilación del backend. | Durante las pruebas se identificaron problemas de conexión entre el frontend y el backend, por lo que no se pudieron confirmar la carga de grupos ni el funcionamiento completo de la creación de reuniones. También se observó que la aplicación abre directamente la pantalla principal en lugar del inicio de sesión. | Revisar la conexión con el backend, verificar la carga de grupos, probar el registro de reuniones y corregir la navegación para que se muestre el inicio de sesión cuando corresponda. |
+|  | @bgarcias1 |  |  |  |
+|  | @mmolinae |  |  |  |
+
+
 ## Product Backlog Priorizado
 
 El siguiente backlog contiene las historias de usuario priorizadas para el desarrollo del proyecto. Cada historia está asociada a un sprint y a un responsable.
