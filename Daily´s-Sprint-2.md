@@ -10,7 +10,7 @@ Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
 |---|---|---|---|---|
 | [HU014](HU014) | @cvalenciac |   || |
 | [HU020](HU020) | @bgarcias1 |   |  | |
-| [HU028](HU028) | @mmolinae |  Se logró migrar tanto el backend como el frontend a nube donde se está utilizando ahora para el backend railway.app y para el fronend vercel  |  | |
+| [HU028](HU028) | @mmolinae |  Se logró migrar tanto el backend como el frontend a nube donde se está utilizando ahora para el backend railway.app y para el fronend vercel  | En estos días se reportó una brecha de seguridad de railway.app con lo cual no se pudo trabajar por un par de días con esta herramienta pero una vez estuvo subida nuevamente se pudo hacer uso de esta herramienta y se espera no tengan ese inconveniente nuevamente | |
 
 
 ### Daily 2. Fecha: 19/10/2026 - Hora: 9:30 p.m.
