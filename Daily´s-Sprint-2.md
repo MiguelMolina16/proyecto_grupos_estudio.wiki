@@ -1,16 +1,14 @@
 ### Daily 3. Fecha: 26/10/2026 - Hora: 9:30 p.m.
 
+**Invitados:** <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
 
-Invitados - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
+**Asistentes:** <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
 
-Asistentes - <(Developers) @cvalenciac / @bgarcias1 / @mmolinae >
-
-
-| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer?  |
+| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |---|---|---|---|---|
-| [HU014](HU014) | @cvalenciac |   || |
-| [HU020](HU020) | @bgarcias1 |   |  | |
-| [HU028](HU028) | @mmolinae |  Se logró migrar tanto el backend como el frontend a nube donde se está utilizando ahora para el backend railway.app y para el fronend vercel  | En estos días se reportó una brecha de seguridad de railway.app con lo cual no se pudo trabajar por un par de días con esta herramienta pero una vez estuvo subida nuevamente se pudo hacer uso de esta herramienta y se espera no tengan ese inconveniente nuevamente | Se va a proceder a verificar que todo esté correcto. |
+| [HU014](HU014) | @cvalenciac | Trate de hacer el merge del registro de usuarios y el inicio de sesión,  Se preparó la HU para integrar los cambios en la rama `develop` y se resolvieron los conflictos detectados en GitHub. También se inició la validación del frontend mediante `flutter pub get` y `flutter analyze`. | El análisis de Flutter identificó un error en `lib/otrapantalla.dart` debido al uso de la clase `Propietario`, que no está definida en el modelo actual `Usuario`. | Revisar el origen del error, validar el frontend y el backend, comprobar que el registro y el inicio de sesión funcionen correctamente y verificar que los cambios no afecten la funcionalidad de reuniones antes de completar el merge de la HU. |
+| [HU020](HU020) | @bgarcias1 | | | |
+| [HU028](HU028) | @mmolinae | Se logró migrar tanto el backend como el frontend a la nube, utilizando Railway para el backend y Vercel para el frontend. | Durante estos días se reportó una brecha de seguridad en Railway, lo que impidió trabajar con esta herramienta durante un par de días. Una vez que el servicio estuvo disponible nuevamente, se pudo continuar trabajando. Se espera que no se presente nuevamente este inconveniente. | Se procederá a verificar que todo esté correcto. |
 
 
 ### Daily 2. Fecha: 19/10/2026 - Hora: 9:30 p.m.
