@@ -25,6 +25,7 @@
 ### Retrospectiva
 
 - [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
+- [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
 
 ### Sprint Review
 
