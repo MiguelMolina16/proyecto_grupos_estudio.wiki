@@ -28,36 +28,36 @@
 
 
 @cvalenciac
-*   **[Arquitectura]:** El nuevo uso de quarkus me impulso a aprender mas sobre el framework y poder expandir mis conocimientos y experiencia asi como flutter para el frontend.
+*   
 
-*   **[Frontend]:** El avance fue progresivo pero impactante , al ver la diferencia con las primeras versiones nos motivo a avanzar cada vez mas.
+*   
 
 @bgarcias1
-*   **Funcionalidad** Trabajar en la funcionalidad de la creación de los grupos de estudio me permitió comprender mejor cómo integrar las funcionalidades del sistema con las tecnologías utilizadas en el proyecto.
+*   
 
 ### ⚓ 2. ¿Qué nos frenó o detuvo? (Anclas)
 *Bloqueos, cuellos de botella o inconvenientes que ralentizaron el ritmo de trabajo.*
 
 @mmolinae
-*   En la HU005 quedo pendiente la incorporación de las pruebas mencionadas por el asesor.
+*   En la HU028 cuando hubo el problema con railway no pudimos desplegar el back y con ello verificar lo que fuesemos haciendo.
 
 @cvalenciac
-*   Permisos en la base de datos no me dejaban avanzar, pero despues fue solucionado
+*   
 
 @bgarcias1
-*   La necesidad de verificar que se cumpla con los requerimientos establecidos.
+*   
 
 ### 🦈 3. ¿Qué peligros o riesgos detectamos? (Tiburones)
 *Riesgos latentes que podrían convertirse en problemas graves en los próximos sprints si no los atendemos.*
 
 @mmolinae
-*   **El tiempo:** Quizás si nos empiezan a pedir demasiadas HU para un solo sprint puede llegar a ser saturante y poco viable de ser cumplido.
+*   **El tiempo:** Quizás no administrar de manera correcta el tiempo puede ser un factor determinante.
 
 @cvalenciac
-*   Falta de reuniones para ver la continuidad de los requerimientos y falla de versiones
+*   
 
 @bgarcias1
-*   Tal vez correr el riesgo de que se acumulen las Historias de Usuario o requieran más tiempo del estimado.
+*   
 
 ---
 
@@ -65,15 +65,14 @@
 *Lista de propuestas e ideas sugeridas por el equipo para solucionar las anclas o mitigar los tiburones.*
 
 @mmolinae
-*   [Idea 1] -> Proponer al asesor las HU que consideramos deben ser las que siguen y que consideramos si podemos cumplir para un sprint.
+*   [Idea 1] -> Estar más pendientes de la actualidad de las herramientas que estamos utilizando por si puede ocurrir algo imprevisto.
 
-*   [Idea 2] -> Propuesta para mejorar la dinámica diaria
 
 @cvalenciac
-*   [Idea 3] -> Hacer una reunion semanal para ver el progreso grupal e individual[Ancla X]
+*   [Idea 3] -> 
 
 @bgarcias1
-*   [Idea 4] -> Realizar las pruebas de integración entre el fronted, backend y la base de datos antes de dar por terminada la funcionalidad.
+*   [Idea 4] -> 
 ---
 
 ## 🎯 Plan de Acción (Action Items)
@@ -82,9 +81,9 @@ Para que la retrospectiva sea efectiva, estas son las acciones concretas e inmed
 
 | # | Acción Concreta | Responsable (Owner) | Criterio de Aceptación / Éxito |
 | :-: | :--- | :--- | :--- |
-| 1 | Concertar con el asesor  las HU del siguiente sprint que veamos más viables para poder implementar | @mmolinae | Cumplimiento de la entrega del sprint |
-| 2 | Realizar reuniones de seguimiento para revisar los avances y así verificar el cumplimiento de los requerimientos y detectar las dificultades a tiempo.  | @bgarcias1 | Cumplir con las reuniones acordadas para identificar de manera oportuna los bloqueos y mantener actualizado el progreso. |
-| 3 | Fijarse mas en los criterios de los requerimientos funcionales | @cvalenciac | Funcionalidades mas completas |
+| 1 | Concertar con el asesor  el paso a seguir para la última etapa del proyecto | @mmolinae | Cumplimiento de la entrega del sprint |
+| 2 |   | @bgarcias1 |  |
+| 3 |  | @cvalenciac |  |
 ---
 
 ## 💬 Notas y Conclusiones del Equipo
@@ -96,11 +95,11 @@ Hasta ahora se ha realizado un buen trabajo y se ha cumplido con los requerimien
 
 Que hicimos bien??
 
-El aprender las nuevas tecnologias y herramientas que nos propusieron , siento que nos acomplamos muy bien 
+El aprender las nuevas tecnologías y herramientas que nos propusieron , siento que nos acoplamos muy bien 
 
 Que no hicimos tan bien??
 
-No tener mas reuniones seguidas
+Plantear que podría haber algún tipo de inconveniente externo que pudiera afectarnos un poco en el desarrollo como nos pasó con railway
 
 Que debemos mantener ??
 
