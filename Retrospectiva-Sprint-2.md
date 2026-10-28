@@ -26,6 +26,8 @@
 @mmolinae
 *   **Las herramientas:** La unión de quarkus y flutter mediante visual studio code funcionó perfectamente, aunque el asesor sugería utilizar otro editor, se observó que no hubo necesidad de utilizarlo sino que con visual studio se logró integrar todo de manera correcta sin problemas e incluso sirviendo en los tres principales sistemas operativos.
 
+** **Migración a nube del backend y el fronend:** Pudimos cumplir con la sugerencia del asesor de migrar a nube el backend y el frontend donde utilizamos para el backend railway y para el frontend vercel. Si bien tuvimos un inconveniente con railway debido a que tuvieron una brecha de seguridad cual interrumpió el servicio para todos los usuarios, posteriormente lo solucionaron bastante rápido y se pudo continuar con la utilización de esta herramienta en el proyecto. 
+
 
 @cvalenciac
 *   
