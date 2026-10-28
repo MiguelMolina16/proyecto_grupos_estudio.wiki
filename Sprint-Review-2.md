@@ -1,4 +1,4 @@
-Enlace al video HU028 Gestión de tareas y consulta de estadísticas de participación: [Enlace]()
+Enlace al video HU028 Gestión de tareas y consulta de estadísticas de participación: [Enlace](https://drive.google.com/file/d/1FqcQ6K1aMBXPddN-ao_zPX9TDOOBF9nx/view?usp=sharing)
 
 
 Enlace al video HU014 Crear reunión asociada a grupo: [Enlace]()
