@@ -58,7 +58,7 @@
 *   **El tiempo:** Quizás no administrar de manera correcta el tiempo puede ser un factor determinante.
 
 @cvalenciac
-*  **El funcionamiento del proyecto depende de herramientas como Railway, Vercel y Supabase. Si alguna presenta inconvenientes de conexión, configuración o disponibilidad, puede dificultar las pruebas y retrasar el desarrollo de las historias de usuario.
+*  **El funcionamiento del proyecto ** depende de herramientas como Railway, Vercel y Supabase. Si alguna presenta inconvenientes de conexión, configuración o disponibilidad, puede dificultar las pruebas y retrasar el desarrollo de las historias de usuario.
 
 @bgarcias1
 *   
@@ -87,7 +87,7 @@ Para que la retrospectiva sea efectiva, estas son las acciones concretas e inmed
 | :-: | :--- | :--- | :--- |
 | 1 | Concertar con el asesor  el paso a seguir para la última etapa del proyecto | @mmolinae | Cumplimiento de la entrega del sprint |
 | 2 |   | @bgarcias1 |  |
-| 3 | Realizar pruebas de integración de HU014 y verificar que la creación de reuniones funcione correctamente con el backend y Supabase, sin afectar las funcionalidades existentes.| @cvalenciac |Verificar que se carguen los grupos, se registren los datos de la reunión y que la funcionalidad quede integrada correctamente.|
+| 3 | Realizar pruebas de integración de la siguiente HU y verificar que funcione correctamente con el backend y Supabase, sin afectar las funcionalidades existentes.| @cvalenciac |Verificar que el despliegue sea exitoso sin afectar ninguna de las HU anteriores .|
 ---
 
 ## 💬 Notas y Conclusiones del Equipo
