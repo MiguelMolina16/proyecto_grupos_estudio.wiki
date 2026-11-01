@@ -58,7 +58,7 @@
 *   **El tiempo:** Quizás no administrar de manera correcta el tiempo puede ser un factor determinante.
 
 @cvalenciac
-*  **El funcionamiento del proyecto ** depende de herramientas como Railway, Vercel y Supabase. Si alguna presenta inconvenientes de conexión, configuración o disponibilidad, puede dificultar las pruebas y retrasar el desarrollo de las historias de usuario.
+*  **El funcionamiento del proyecto** depende de herramientas como Railway, Vercel y Supabase. Si alguna presenta inconvenientes de conexión, configuración o disponibilidad, puede dificultar las pruebas y retrasar el desarrollo de las historias de usuario.
 
 @bgarcias1
 *   
