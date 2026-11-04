@@ -80,7 +80,7 @@
 *   [Idea 3] ->  Realizar pruebas de integración de cada historia de usuario antes de solicitar su incorporación a develop, verificando tanto el funcionamiento del frontend como la comunicación con el backend.
 
 @bgarcias1
-*   [Idea 4] -> 
+*   [Idea 4] -> Mejorar la comunicación y coordinación al momento de subir los cambios a GitHub, para evitar conflictos y problemas en el funcionamiento de la aplicación.
 ---
 
 ## 🎯 Plan de Acción (Action Items)
