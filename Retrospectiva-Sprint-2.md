@@ -90,7 +90,7 @@ Para que la retrospectiva sea efectiva, estas son las acciones concretas e inmed
 | # | Acción Concreta | Responsable (Owner) | Criterio de Aceptación / Éxito |
 | :-: | :--- | :--- | :--- |
 | 1 | Concertar con el asesor  el paso a seguir para la última etapa del proyecto | @mmolinae | Cumplimiento de la entrega del sprint |
-| 2 |   | @bgarcias1 |  |
+| 2 | Verificar y configurar correctamente el entorno de desarrollo y la conexión entre el fronted y el backend.  | @bgarcias1 | Lograr ejecutar correctamente la aplicación y comprobar que las consultas muestren las reuniones correspondientes. |
 | 3 | Realizar pruebas de integración de la siguiente HU y verificar que funcione correctamente con el backend y Supabase, sin afectar las funcionalidades existentes.| @cvalenciac |Verificar que el despliegue sea exitoso sin afectar ninguna de las HU anteriores .|
 ---
 
